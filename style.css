@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(33, 32, 32);
+}
+.lab{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10em;
+    margin-top: 0.5em;
+    color: blueviolet;
+}
+.btns{
+    display: flex;
+    /* align-items: ; */
+    justify-content: center;
+    margin-top: 10px;
+    /* padding: 15px 20px; */
+}
+.fun-btn{
+    /* background-color: black; */
+    color: azure;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    margin-left: 20px;
+    background-color: blue;
+    transition: background-color 0.25s;
+    border-radius: 8px;
+    border: none;
+    
+    
+}
+.fun-btn:hover{
+    background-color: blueviolet;
+    cursor: pointer;
+}
